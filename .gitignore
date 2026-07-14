@@ -1,0 +1,26 @@
+# Gradle / build output
+.gradle
+/build
+app/build
+/captures
+.externalNativeBuild
+.cxx
+.kotlin
+
+# Local machine config (contains your local Android SDK path)
+local.properties
+
+# IDE
+*.iml
+.idea/
+
+# macOS
+.DS_Store
+
+# Raw source artwork (not needed to build; shipped images live in app/src/main/res/drawable)
+/backgrounds
+/characters
+
+# Pre-built APK is published on purpose (see README), so it must NOT be ignored:
+!/release
+!/release/*.apk
